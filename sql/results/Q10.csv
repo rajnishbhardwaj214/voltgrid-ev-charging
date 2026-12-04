@@ -1,0 +1,11 @@
+charger_id,station_name,charger_type,fault_events,down_hours,downtime_pct
+CH0140,VoltGrid MG Road,DC Fast 30kW,38,580.0,6.6
+CH0205,VoltGrid Sector 15,DC Fast 30kW,32,469.0,5.4
+CH0001,VoltGrid Connaught Place,DC Fast 30kW,28,454.0,5.2
+CH0112,VoltGrid Yamuna Expressway,DC Fast 60kW,33,439.0,5.0
+CH0122,VoltGrid Cyber Hub,DC Fast 30kW,34,435.0,5.0
+CH0110,VoltGrid Yamuna Expressway,DC Fast 60kW,29,415.0,4.7
+CH0087,VoltGrid Sector 62,DC Fast 30kW,25,388.0,4.4
+CH0109,VoltGrid Yamuna Expressway,DC Fast 30kW,25,381.0,4.4
+CH0154,VoltGrid Kherki Daula NH-48,DC Fast 60kW,25,321.0,3.7
+CH0141,VoltGrid MG Road,DC Fast 30kW,24,293.0,3.3

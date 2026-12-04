@@ -1,0 +1,11 @@
+station_name,city,station_type,revenue_inr,billed_sessions
+VoltGrid Kherki Daula NH-48,Gurugram,Highway,2826672.0,4587
+VoltGrid Saket,Delhi,Mall,1648281.0,4508
+VoltGrid NH-9 Dasna,Ghaziabad,Highway,1227785.0,1964
+VoltGrid Singhu Border NH-44,Delhi,Highway,1193571.0,2020
+VoltGrid Sector 18,Noida,Mall,1036119.0,3299
+VoltGrid Cyber Hub,Gurugram,Mall,963010.0,3092
+VoltGrid Vasant Kunj,Delhi,Mall,959824.0,3207
+VoltGrid Yamuna Expressway,Noida,Highway,894680.0,2015
+VoltGrid MG Road,Gurugram,Metro/Public Parking,879105.0,2632
+VoltGrid Connaught Place,Delhi,Metro/Public Parking,842582.0,2737

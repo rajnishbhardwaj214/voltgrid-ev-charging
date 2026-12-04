@@ -1,0 +1,7 @@
+station_type,weekday_attempts_per_day,weekend_attempts_per_day,weekend_to_weekday_ratio
+Mall,89.8,160.2,1.78
+Highway,29.0,42.5,1.46
+Residential Society,47.5,52.8,1.11
+Fuel Station,8.7,8.2,0.94
+Metro/Public Parking,74.6,44.7,0.6
+Office Park,107.8,22.6,0.21

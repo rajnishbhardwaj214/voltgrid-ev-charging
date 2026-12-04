@@ -1,0 +1,5 @@
+usage_bucket,customers,sessions,revenue_inr,revenue_share_pct
+1 session,20,20,3024.0,0.0
+2-3,127,333,49536.0,0.2
+4-9,1567,10992,2754118.0,8.6
+10+,3633,93424,29081917.0,91.2

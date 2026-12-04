@@ -1,0 +1,6 @@
+city,stations,attempts,revenue_inr,gross_margin_inr,abandon_rate_pct
+Delhi,28,49689,13131712.0,6841854.0,11.3
+Gurugram,18,38077,9688327.0,5215918.0,18.3
+Noida,14,23203,4848504.0,2515168.0,22.4
+Ghaziabad,10,9352,2855840.0,1555773.0,9.1
+Faridabad,10,7355,2551000.0,1373580.0,3.1

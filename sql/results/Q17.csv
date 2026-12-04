@@ -1,0 +1,4 @@
+customer_type,billed_sessions,energy_kwh,avg_kwh_per_session,revenue_inr,discount_pct_of_energy_charge,margin_per_kwh_inr
+Private EV Owner,79785,1350822.0,16.9,23700290.0,1.7,9.38
+Cab Fleet,23982,508545.0,21.2,8781731.0,11.4,8.89
+Commercial 2W/3W Fleet,5032,34620.0,6.9,593362.0,2.5,9.18

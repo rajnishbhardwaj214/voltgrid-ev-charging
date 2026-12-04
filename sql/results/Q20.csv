@@ -1,0 +1,11 @@
+station_name,city,station_type,attempts,abandon_rate_pct,avg_wait_min_when_waiting
+VoltGrid Cyber Hub,Gurugram,Mall,5064,38.9,85.9
+VoltGrid Aerocity,Delhi,Office Park,4114,37.1,87.1
+VoltGrid Udyog Vihar,Gurugram,Office Park,3889,36.4,86.5
+VoltGrid Sector 62,Noida,Office Park,4053,36.4,88.5
+VoltGrid Sector 18,Noida,Mall,5167,36.2,79.7
+VoltGrid Golf Course Road,Gurugram,Office Park,3922,35.7,87.8
+VoltGrid Sector 137,Noida,Residential Society,627,34.9,238.9
+VoltGrid Sector 44,Noida,Office Park,1683,34.7,142.9
+VoltGrid Sector 49,Gurugram,Mall,2147,21.4,79.7
+VoltGrid Indirapuram,Ghaziabad,Mall,2151,21.3,69.1

@@ -1,0 +1,19 @@
+station_type,hour_of_day,attempts,rk
+Fuel Station,11,165,1
+Fuel Station,9,154,2
+Fuel Station,13,147,3
+Highway,17,718,1
+Highway,16,689,2
+Highway,15,646,3
+Mall,19,3781,1
+Mall,20,3563,2
+Mall,18,3525,3
+Metro/Public Parking,18,1657,1
+Metro/Public Parking,19,1643,2
+Metro/Public Parking,9,1521,3
+Office Park,10,3561,1
+Office Park,9,3544,2
+Office Park,17,2499,3
+Residential Society,23,1600,1
+Residential Society,0,1551,2
+Residential Society,22,1425,3

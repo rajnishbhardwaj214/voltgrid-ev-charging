@@ -1,0 +1,81 @@
+station_name,city,station_type,chargers,revenue_inr,electricity_inr,fixed_cost_inr,net_profit_inr,status
+VoltGrid Sahibabad,Ghaziabad,Fuel Station,3,133063.0,63094.0,197864.0,-127895.0,Loss-making
+VoltGrid Pataudi Road,Gurugram,Fuel Station,3,96970.0,48470.0,149897.0,-101397.0,Loss-making
+VoltGrid Mohan Nagar,Ghaziabad,Fuel Station,2,142706.0,67810.0,167885.0,-92989.0,Loss-making
+VoltGrid Sector 98 Expressway,Noida,Fuel Station,2,155103.0,73434.0,167885.0,-86216.0,Loss-making
+VoltGrid Narela,Delhi,Fuel Station,2,156154.0,74106.0,167885.0,-85838.0,Loss-making
+VoltGrid Mundka,Delhi,Fuel Station,2,105575.0,51869.0,119918.0,-66212.0,Loss-making
+VoltGrid Ballabgarh,Faridabad,Fuel Station,2,106367.0,52354.0,119918.0,-65904.0,Loss-making
+VoltGrid Najafgarh,Delhi,Fuel Station,2,168319.0,79558.0,143901.0,-55141.0,Loss-making
+VoltGrid IMT Manesar,Gurugram,Office Park,3,141728.0,71856.0,124715.0,-54842.0,Loss-making
+VoltGrid Sector 37,Faridabad,Office Park,2,137404.0,69885.0,115121.0,-47602.0,Loss-making
+VoltGrid Laxmi Nagar,Delhi,Metro/Public Parking,2,148512.0,74443.0,115121.0,-41052.0,Loss-making
+VoltGrid Neharpar,Faridabad,Residential Society,2,40424.0,19595.0,55162.0,-34332.0,Loss-making
+VoltGrid Manesar,Gurugram,Fuel Station,3,312656.0,147853.0,197864.0,-33061.0,Loss-making
+VoltGrid Sector 86,Faridabad,Residential Society,2,43166.0,20995.0,55162.0,-32991.0,Loss-making
+VoltGrid Indirapuram,Ghaziabad,Mall,2,318483.0,152382.0,199064.0,-32963.0,Loss-making
+VoltGrid Sector 76,Noida,Residential Society,3,107397.0,54136.0,85142.0,-31881.0,Loss-making
+VoltGrid Raj Nagar Extension,Ghaziabad,Residential Society,2,95099.0,46045.0,75548.0,-26494.0,Loss-making
+VoltGrid Sector 137,Noida,Residential Society,3,83351.0,43692.0,60425.0,-20767.0,Loss-making
+VoltGrid Vikaspuri,Delhi,Residential Society,3,93922.0,48050.0,64756.0,-18884.0,Loss-making
+VoltGrid Greater Faridabad,Faridabad,Residential Society,3,92205.0,44837.0,64756.0,-17388.0,Loss-making
+VoltGrid Old Faridabad,Faridabad,Metro/Public Parking,2,278087.0,137518.0,155893.0,-15324.0,Loss-making
+VoltGrid Sector 93,Noida,Residential Society,2,86503.0,44059.0,55162.0,-12718.0,Loss-making
+VoltGrid Burari,Delhi,Residential Society,2,88132.0,45416.0,55162.0,-12446.0,Loss-making
+VoltGrid Dwarka Expressway,Gurugram,Residential Society,4,199297.0,96018.0,115121.0,-11842.0,Loss-making
+VoltGrid Sarita Vihar,Delhi,Residential Society,4,208478.0,104717.0,115121.0,-11361.0,Loss-making
+VoltGrid Kalkaji,Delhi,Residential Society,2,92082.0,47470.0,55162.0,-10549.0,Loss-making
+VoltGrid Crossings Republik,Ghaziabad,Residential Society,2,87458.0,42124.0,55162.0,-9828.0,Loss-making
+VoltGrid Sector 21C,Faridabad,Residential Society,2,57418.0,29676.0,36573.0,-8831.0,Loss-making
+VoltGrid Siddharth Vihar,Ghaziabad,Residential Society,2,26794.0,14179.0,21007.0,-8392.0,Loss-making
+VoltGrid Sector 44,Noida,Office Park,2,263304.0,132375.0,135507.0,-4578.0,Loss-making
+VoltGrid Sector 126,Noida,Office Park,3,297666.0,149731.0,145101.0,2834.0,Profitable
+VoltGrid Preet Vihar,Delhi,Office Park,3,263763.0,134714.0,124715.0,4334.0,Profitable
+VoltGrid Sohna Road,Gurugram,Residential Society,2,81248.0,41524.0,34306.0,5418.0,Profitable
+VoltGrid Sector 132,Noida,Office Park,3,306046.0,154383.0,145101.0,6563.0,Profitable
+VoltGrid Sector 14,Gurugram,Metro/Public Parking,3,179120.0,93758.0,76169.0,9193.0,Profitable
+VoltGrid Vaishali,Ghaziabad,Metro/Public Parking,3,189793.0,98043.0,80703.0,11047.0,Profitable
+VoltGrid Okhla,Delhi,Office Park,3,318839.0,161982.0,145101.0,11756.0,Profitable
+VoltGrid Sector 56,Gurugram,Office Park,3,323815.0,163502.0,145101.0,15212.0,Profitable
+VoltGrid Sector 82,Gurugram,Residential Society,3,199176.0,96648.0,85142.0,17386.0,Profitable
+VoltGrid Sector 109,Gurugram,Residential Society,3,200860.0,97856.0,85142.0,17862.0,Profitable
+VoltGrid Pitampura,Delhi,Residential Society,4,193519.0,98789.0,74349.0,20381.0,Profitable
+VoltGrid Sector 50,Noida,Residential Society,3,175262.0,89537.0,64756.0,20970.0,Profitable
+VoltGrid Mayur Vihar,Delhi,Residential Society,3,179533.0,91777.0,64756.0,23001.0,Profitable
+VoltGrid NIT,Faridabad,Metro/Public Parking,2,164329.0,84904.0,55931.0,23494.0,Profitable
+VoltGrid Sushant Lok,Gurugram,Residential Society,2,158749.0,78277.0,55162.0,25310.0,Profitable
+VoltGrid Gaur City,Noida,Residential Society,3,192137.0,99146.0,64756.0,28235.0,Profitable
+VoltGrid Vasundhara,Ghaziabad,Residential Society,3,181502.0,88491.0,64756.0,28255.0,Profitable
+VoltGrid Karol Bagh,Delhi,Metro/Public Parking,3,241822.0,124946.0,84675.0,32201.0,Profitable
+VoltGrid Sector 16,Noida,Metro/Public Parking,4,247085.0,131349.0,68600.0,47137.0,Profitable
+VoltGrid Janakpuri,Delhi,Mall,3,562380.0,265108.0,249429.0,47843.0,Profitable
+VoltGrid Kaushambi,Ghaziabad,Metro/Public Parking,3,453157.0,227705.0,165487.0,59965.0,Profitable
+VoltGrid Sector 49,Gurugram,Mall,2,524423.0,243485.0,219450.0,61489.0,Profitable
+VoltGrid Kashmere Gate,Delhi,Metro/Public Parking,2,414727.0,208072.0,135507.0,71148.0,Profitable
+VoltGrid Dwarka,Delhi,Metro/Public Parking,4,493100.0,246578.0,175080.0,71443.0,Profitable
+VoltGrid Lajpat Nagar,Delhi,Metro/Public Parking,3,368770.0,182567.0,111540.0,74663.0,Profitable
+VoltGrid Pari Chowk,Noida,Metro/Public Parking,2,424771.0,211779.0,135507.0,77485.0,Profitable
+VoltGrid Rajouri Garden,Delhi,Mall,2,520268.0,245918.0,189411.0,84938.0,Profitable
+VoltGrid Hauz Khas,Delhi,Metro/Public Parking,3,433013.0,215806.0,124715.0,92493.0,Profitable
+VoltGrid Nehru Place,Delhi,Office Park,4,510340.0,257779.0,154694.0,97867.0,Profitable
+VoltGrid DLF Phase 3,Gurugram,Mall,5,628947.0,302760.0,227844.0,98344.0,Profitable
+VoltGrid Sector 15,Faridabad,Mall,4,791952.0,363783.0,299795.0,128374.0,Profitable
+VoltGrid Sector 62,Noida,Office Park,3,579079.0,292168.0,145101.0,141811.0,Profitable
+VoltGrid Udyog Vihar,Gurugram,Office Park,3,576562.0,287344.0,145101.0,144117.0,Profitable
+VoltGrid Aerocity,Delhi,Office Park,3,587393.0,296692.0,145101.0,145600.0,Profitable
+VoltGrid Golf Course Road,Gurugram,Office Park,3,584172.0,290756.0,145101.0,148315.0,Profitable
+VoltGrid MG Road,Gurugram,Metro/Public Parking,5,879105.0,435323.0,269815.0,173967.0,Profitable
+VoltGrid Shalimar Bagh,Delhi,Mall,2,772531.0,357854.0,239836.0,174842.0,Profitable
+VoltGrid Pragati Maidan,Delhi,Metro/Public Parking,5,778142.0,389562.0,205060.0,183520.0,Profitable
+VoltGrid Rohini,Delhi,Mall,2,788140.0,360498.0,243433.0,184209.0,Profitable
+VoltGrid Connaught Place,Delhi,Metro/Public Parking,5,842582.0,419311.0,229043.0,194227.0,Profitable
+VoltGrid Sector 29,Gurugram,Mall,3,811816.0,378821.0,229043.0,203952.0,Profitable
+VoltGrid Yamuna Expressway,Noida,Highway,4,894680.0,373428.0,311786.0,209466.0,Profitable
+VoltGrid Vasant Kunj,Delhi,Mall,4,959824.0,451382.0,259023.0,249419.0,Profitable
+VoltGrid Surajkund Road,Faridabad,Highway,3,839648.0,353874.0,226201.0,259573.0,Profitable
+VoltGrid Cyber Hub,Gurugram,Mall,2,963010.0,444907.0,219450.0,298654.0,Profitable
+VoltGrid Sector 18,Noida,Mall,2,1036119.0,484120.0,219450.0,332550.0,Profitable
+VoltGrid Singhu Border NH-44,Delhi,Highway,3,1193571.0,490318.0,281807.0,421446.0,Profitable
+VoltGrid NH-9 Dasna,Ghaziabad,Highway,3,1227785.0,500194.0,281807.0,445783.0,Profitable
+VoltGrid Saket,Delhi,Mall,2,1648281.0,764576.0,239836.0,643869.0,Profitable
+VoltGrid Kherki Daula NH-48,Gurugram,Highway,3,2826672.0,1153249.0,281807.0,1391615.0,Profitable

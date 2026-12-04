@@ -1,0 +1,81 @@
+city,station_name,revenue_inr,rank_in_city,pct_of_city_revenue
+Delhi,VoltGrid Saket,1648281.0,1,12.6
+Delhi,VoltGrid Singhu Border NH-44,1193571.0,2,9.1
+Delhi,VoltGrid Vasant Kunj,959824.0,3,7.3
+Delhi,VoltGrid Connaught Place,842582.0,4,6.4
+Delhi,VoltGrid Rohini,788140.0,5,6.0
+Delhi,VoltGrid Pragati Maidan,778142.0,6,5.9
+Delhi,VoltGrid Shalimar Bagh,772531.0,7,5.9
+Delhi,VoltGrid Aerocity,587393.0,8,4.5
+Delhi,VoltGrid Janakpuri,562380.0,9,4.3
+Delhi,VoltGrid Rajouri Garden,520268.0,10,4.0
+Delhi,VoltGrid Nehru Place,510340.0,11,3.9
+Delhi,VoltGrid Dwarka,493100.0,12,3.8
+Delhi,VoltGrid Hauz Khas,433013.0,13,3.3
+Delhi,VoltGrid Kashmere Gate,414727.0,14,3.2
+Delhi,VoltGrid Lajpat Nagar,368770.0,15,2.8
+Delhi,VoltGrid Okhla,318839.0,16,2.4
+Delhi,VoltGrid Preet Vihar,263763.0,17,2.0
+Delhi,VoltGrid Karol Bagh,241822.0,18,1.8
+Delhi,VoltGrid Sarita Vihar,208478.0,19,1.6
+Delhi,VoltGrid Pitampura,193519.0,20,1.5
+Delhi,VoltGrid Mayur Vihar,179533.0,21,1.4
+Delhi,VoltGrid Najafgarh,168319.0,22,1.3
+Delhi,VoltGrid Narela,156154.0,23,1.2
+Delhi,VoltGrid Laxmi Nagar,148512.0,24,1.1
+Delhi,VoltGrid Mundka,105575.0,25,0.8
+Delhi,VoltGrid Vikaspuri,93922.0,26,0.7
+Delhi,VoltGrid Kalkaji,92082.0,27,0.7
+Delhi,VoltGrid Burari,88132.0,28,0.7
+Faridabad,VoltGrid Surajkund Road,839648.0,1,32.9
+Faridabad,VoltGrid Sector 15,791952.0,2,31.0
+Faridabad,VoltGrid Old Faridabad,278087.0,3,10.9
+Faridabad,VoltGrid NIT,164329.0,4,6.4
+Faridabad,VoltGrid Sector 37,137404.0,5,5.4
+Faridabad,VoltGrid Ballabgarh,106367.0,6,4.2
+Faridabad,VoltGrid Greater Faridabad,92205.0,7,3.6
+Faridabad,VoltGrid Sector 21C,57418.0,8,2.3
+Faridabad,VoltGrid Sector 86,43166.0,9,1.7
+Faridabad,VoltGrid Neharpar,40424.0,10,1.6
+Ghaziabad,VoltGrid NH-9 Dasna,1227785.0,1,43.0
+Ghaziabad,VoltGrid Kaushambi,453157.0,2,15.9
+Ghaziabad,VoltGrid Indirapuram,318483.0,3,11.2
+Ghaziabad,VoltGrid Vaishali,189793.0,4,6.6
+Ghaziabad,VoltGrid Vasundhara,181502.0,5,6.4
+Ghaziabad,VoltGrid Mohan Nagar,142706.0,6,5.0
+Ghaziabad,VoltGrid Sahibabad,133063.0,7,4.7
+Ghaziabad,VoltGrid Raj Nagar Extension,95099.0,8,3.3
+Ghaziabad,VoltGrid Crossings Republik,87458.0,9,3.1
+Ghaziabad,VoltGrid Siddharth Vihar,26794.0,10,0.9
+Gurugram,VoltGrid Kherki Daula NH-48,2826672.0,1,29.2
+Gurugram,VoltGrid Cyber Hub,963010.0,2,9.9
+Gurugram,VoltGrid MG Road,879105.0,3,9.1
+Gurugram,VoltGrid Sector 29,811816.0,4,8.4
+Gurugram,VoltGrid DLF Phase 3,628947.0,5,6.5
+Gurugram,VoltGrid Golf Course Road,584172.0,6,6.0
+Gurugram,VoltGrid Udyog Vihar,576562.0,7,6.0
+Gurugram,VoltGrid Sector 49,524423.0,8,5.4
+Gurugram,VoltGrid Sector 56,323815.0,9,3.3
+Gurugram,VoltGrid Manesar,312656.0,10,3.2
+Gurugram,VoltGrid Sector 109,200860.0,11,2.1
+Gurugram,VoltGrid Dwarka Expressway,199297.0,12,2.1
+Gurugram,VoltGrid Sector 82,199176.0,13,2.1
+Gurugram,VoltGrid Sector 14,179120.0,14,1.8
+Gurugram,VoltGrid Sushant Lok,158749.0,15,1.6
+Gurugram,VoltGrid IMT Manesar,141728.0,16,1.5
+Gurugram,VoltGrid Pataudi Road,96970.0,17,1.0
+Gurugram,VoltGrid Sohna Road,81248.0,18,0.8
+Noida,VoltGrid Sector 18,1036119.0,1,21.4
+Noida,VoltGrid Yamuna Expressway,894680.0,2,18.5
+Noida,VoltGrid Sector 62,579079.0,3,11.9
+Noida,VoltGrid Pari Chowk,424771.0,4,8.8
+Noida,VoltGrid Sector 132,306046.0,5,6.3
+Noida,VoltGrid Sector 126,297666.0,6,6.1
+Noida,VoltGrid Sector 44,263304.0,7,5.4
+Noida,VoltGrid Sector 16,247085.0,8,5.1
+Noida,VoltGrid Gaur City,192137.0,9,4.0
+Noida,VoltGrid Sector 50,175262.0,10,3.6
+Noida,VoltGrid Sector 98 Expressway,155103.0,11,3.2
+Noida,VoltGrid Sector 76,107397.0,12,2.2
+Noida,VoltGrid Sector 93,86503.0,13,1.8
+Noida,VoltGrid Sector 137,83351.0,14,1.7

@@ -1,0 +1,7 @@
+station_type,stations,attempts,revenue_inr,revenue_per_station_inr,abandon_rate_pct
+Highway,5,12012,6982356.0,1396471.0,0.5
+Mall,13,40158,10326175.0,794321.0,18.6
+Metro/Public Parking,16,24093,6536115.0,408507.0,5.9
+Office Park,13,30403,4890111.0,376162.0,26.8
+Fuel Station,9,3123,1376913.0,152990.0,0.4
+Residential Society,24,17887,2963712.0,123488.0,9.6

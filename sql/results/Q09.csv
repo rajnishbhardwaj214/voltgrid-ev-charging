@@ -1,0 +1,17 @@
+station_name,city,station_type,chargers,utilization_pct,revenue_inr
+VoltGrid Sahibabad,Ghaziabad,Fuel Station,3,0.7,133063.0
+VoltGrid Pataudi Road,Gurugram,Fuel Station,3,1.0,96970.0
+VoltGrid Mohan Nagar,Ghaziabad,Fuel Station,2,1.1,142706.0
+VoltGrid Narela,Delhi,Fuel Station,2,1.2,156154.0
+VoltGrid Sector 98 Expressway,Noida,Fuel Station,2,1.2,155103.0
+VoltGrid Najafgarh,Delhi,Fuel Station,2,1.3,168319.0
+VoltGrid Ballabgarh,Faridabad,Fuel Station,2,1.6,106367.0
+VoltGrid Mundka,Delhi,Fuel Station,2,1.6,105575.0
+VoltGrid Manesar,Gurugram,Fuel Station,3,1.7,312656.0
+VoltGrid Neharpar,Faridabad,Residential Society,2,3.3,40424.0
+VoltGrid Sector 86,Faridabad,Residential Society,2,3.5,43166.0
+VoltGrid Old Faridabad,Faridabad,Metro/Public Parking,2,4.0,278087.0
+VoltGrid Lajpat Nagar,Delhi,Metro/Public Parking,3,4.0,368770.0
+VoltGrid Sector 76,Noida,Residential Society,3,4.6,107397.0
+VoltGrid Surajkund Road,Faridabad,Highway,3,5.0,839648.0
+VoltGrid Yamuna Expressway,Noida,Highway,4,5.1,894680.0

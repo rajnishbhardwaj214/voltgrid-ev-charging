@@ -1,0 +1,5 @@
+grp,period,night_attempts,night_attempts_per_month,night_revenue_per_month_inr
+Control cities,"Before (Nov-Feb, 4 mo)",2615,654.0,185991.0
+Control cities,"After (Mar-Oct, 8 mo)",7523,940.0,267871.0
+Offer cities,"Before (Nov-Feb, 4 mo)",3252,813.0,214900.0
+Offer cities,"After (Mar-Oct, 8 mo)",11664,1458.0,345155.0

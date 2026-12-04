@@ -1,0 +1,4 @@
+charger_type,chargers,revenue_per_available_hour_inr,revenue_per_charger_month_inr,utilization_pct,gross_margin_pct
+DC Fast 60kW,28,39.4,26335.0,4.7,57.0
+DC Fast 30kW,79,24.3,15995.0,5.9,52.3
+AC Slow 7.4kW,118,9.2,6401.0,13.3,49.9

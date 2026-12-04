@@ -1,0 +1,8 @@
+fault_type,events,total_hours,avg_hours_to_fix,sla_breach_pct,repair_cost_inr
+Grid/Power outage,541,2214.0,4.1,2.8,0.0
+Communication (OCPP) loss,242,1998.0,8.3,17.4,213300.0
+Connector/Cable damage,233,1639.0,7.0,8.6,560200.0
+Power module failure,154,1550.0,10.1,29.9,2074500.0
+Overheating,89,1129.0,12.7,42.7,442300.0
+Software/Firmware,122,1041.0,8.5,17.2,107600.0
+Payment gateway error,66,498.0,7.5,12.1,49200.0
