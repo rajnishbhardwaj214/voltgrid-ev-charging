@@ -1,0 +1,81 @@
+station_id,station_name,city,station_type,chargers,util,net,abandon_rate,revenue,est_lost
+ST001,VoltGrid Connaught Place,Delhi,Metro/Public Parking,5,7.9,194227.2,2.7,842581.7,14830.5
+ST002,VoltGrid Saket,Delhi,Mall,2,22.1,643869.3,13.2,1648281.2,260525.7
+ST003,VoltGrid Nehru Place,Delhi,Office Park,4,14.2,97867.1,14.1,510340.4,80580.0
+ST004,VoltGrid Dwarka,Delhi,Metro/Public Parking,4,6.4,71442.7,1.7,493100.4,7218.6
+ST005,VoltGrid Rohini,Delhi,Mall,2,13.8,184208.5,17.8,788139.6,130718.0
+ST006,VoltGrid Lajpat Nagar,Delhi,Metro/Public Parking,3,4.0,74663.0,0.1,368770.1,360.0
+ST007,VoltGrid Karol Bagh,Delhi,Metro/Public Parking,3,7.7,32201.2,9.4,241821.9,31526.0
+ST008,VoltGrid Janakpuri,Delhi,Mall,3,10.2,47843.2,13.9,562380.2,61040.0
+ST009,VoltGrid Pitampura,Delhi,Residential Society,4,8.5,20381.2,2.9,193518.8,6174.0
+ST010,VoltGrid Vasant Kunj,Delhi,Mall,4,14.2,249419.4,7.7,959824.4,65405.0
+ST011,VoltGrid Mayur Vihar,Delhi,Residential Society,3,10.3,23000.8,6.7,179533.1,13832.0
+ST012,VoltGrid Okhla,Delhi,Office Park,3,11.8,11756.1,14.5,318839.1,47329.1
+ST013,VoltGrid Rajouri Garden,Delhi,Mall,2,12.9,84938.4,18.4,520267.8,98359.0
+ST014,VoltGrid Hauz Khas,Delhi,Metro/Public Parking,3,23.8,92492.6,12.9,433012.8,65520.0
+ST015,VoltGrid Laxmi Nagar,Delhi,Metro/Public Parking,2,12.3,-41051.7,5.6,148512.2,9318.2
+ST016,VoltGrid Preet Vihar,Delhi,Office Park,3,14.7,4334.2,12.0,263762.6,36485.5
+ST017,VoltGrid Narela,Delhi,Fuel Station,2,1.2,-85837.7,0.3,156153.8,588.0
+ST018,VoltGrid Mundka,Delhi,Fuel Station,2,1.6,-66212.4,0.0,105574.8,0.0
+ST019,VoltGrid Najafgarh,Delhi,Fuel Station,2,1.3,-55140.9,0.6,168318.8,833.5
+ST020,VoltGrid Burari,Delhi,Residential Society,2,7.6,-12445.7,6.5,88132.2,6818.1
+ST021,VoltGrid Aerocity,Delhi,Office Park,3,20.5,145600.4,37.1,587392.8,300520.0
+ST022,VoltGrid Kashmere Gate,Delhi,Metro/Public Parking,2,10.9,71147.7,13.6,414727.1,64308.0
+ST023,VoltGrid Sarita Vihar,Delhi,Residential Society,4,6.7,-11360.8,13.7,208477.8,30212.0
+ST024,VoltGrid Vikaspuri,Delhi,Residential Society,3,5.5,-18884.0,1.6,93922.1,1703.4
+ST025,VoltGrid Shalimar Bagh,Delhi,Mall,2,10.4,174841.6,3.8,772530.9,31540.0
+ST026,VoltGrid Pragati Maidan,Delhi,Metro/Public Parking,5,8.2,183519.9,1.9,778141.9,10172.0
+ST027,VoltGrid Kalkaji,Delhi,Residential Society,2,8.0,-10549.5,7.8,92082.4,8372.0
+ST028,VoltGrid Singhu Border NH-44,Delhi,Highway,3,5.8,421446.3,0.0,1193571.4,0.0
+ST029,VoltGrid Sector 18,Noida,Mall,2,27.2,332549.6,36.2,1036119.1,516145.0
+ST030,VoltGrid Sector 62,Noida,Office Park,3,20.5,141810.8,36.4,579079.0,290779.8
+ST031,VoltGrid Sector 137,Noida,Residential Society,3,6.0,-20766.6,34.9,83351.3,39858.0
+ST032,VoltGrid Sector 50,Noida,Residential Society,3,10.2,20970.1,7.9,175262.3,16380.0
+ST033,VoltGrid Gaur City,Noida,Residential Society,3,11.3,28234.9,8.0,192136.7,18018.0
+ST034,VoltGrid Sector 44,Noida,Office Park,2,12.3,-4578.2,34.7,263304.1,110916.0
+ST035,VoltGrid Sector 126,Noida,Office Park,3,10.9,2834.1,16.4,297665.9,53764.0
+ST036,VoltGrid Pari Chowk,Noida,Metro/Public Parking,2,10.8,77484.7,14.6,424770.9,70422.7
+ST037,VoltGrid Sector 76,Noida,Residential Society,3,4.6,-31880.5,5.7,107396.8,6540.0
+ST038,VoltGrid Sector 93,Noida,Residential Society,2,7.5,-12717.9,8.0,86502.9,7927.1
+ST039,VoltGrid Yamuna Expressway,Noida,Highway,4,5.1,209465.8,0.2,894680.0,1903.8
+ST040,VoltGrid Sector 98 Expressway,Noida,Fuel Station,2,1.2,-86215.8,0.0,155102.8,0.0
+ST041,VoltGrid Sector 16,Noida,Metro/Public Parking,4,6.2,47137.2,0.4,247085.4,1080.0
+ST042,VoltGrid Sector 132,Noida,Office Park,3,11.2,6562.6,16.0,306046.4,52850.0
+ST043,VoltGrid Cyber Hub,Gurugram,Mall,2,26.8,298653.5,38.9,963010.5,523845.0
+ST044,VoltGrid Golf Course Road,Gurugram,Office Park,3,19.4,148314.9,35.7,584171.9,280072.0
+ST045,VoltGrid Sohna Road,Gurugram,Residential Society,2,11.3,5417.7,14.2,81248.3,14924.0
+ST046,VoltGrid Udyog Vihar,Gurugram,Office Park,3,18.7,144117.4,36.4,576562.4,280952.5
+ST047,VoltGrid Sector 56,Gurugram,Office Park,3,11.4,15212.1,15.7,323814.6,51252.0
+ST048,VoltGrid DLF Phase 3,Gurugram,Mall,5,19.1,98343.6,4.3,628947.2,28470.0
+ST049,VoltGrid MG Road,Gurugram,Metro/Public Parking,5,5.2,173966.8,0.1,879105.5,423.8
+ST050,VoltGrid Sector 82,Gurugram,Residential Society,3,8.0,17385.7,11.1,199175.5,22370.0
+ST051,VoltGrid Manesar,Gurugram,Fuel Station,3,1.7,-33061.2,0.3,312655.9,456.2
+ST052,VoltGrid Sector 14,Gurugram,Metro/Public Parking,3,6.7,9192.7,7.2,179119.7,9808.0
+ST053,VoltGrid Kherki Daula NH-48,Gurugram,Highway,3,12.9,1391615.2,1.1,2826671.6,32677.7
+ST054,VoltGrid Sushant Lok,Gurugram,Residential Society,2,13.1,25309.7,16.2,158749.4,31332.8
+ST055,VoltGrid Sector 29,Gurugram,Mall,3,16.8,203952.4,16.9,811816.5,174370.0
+ST056,VoltGrid Dwarka Expressway,Gurugram,Residential Society,4,6.1,-11841.9,10.7,199297.1,20748.0
+ST057,VoltGrid Sector 49,Gurugram,Mall,2,14.8,61488.5,21.4,524422.9,122620.0
+ST058,VoltGrid IMT Manesar,Gurugram,Office Park,3,7.7,-54842.5,2.9,141728.0,4459.4
+ST059,VoltGrid Pataudi Road,Gurugram,Fuel Station,3,1.0,-101397.3,0.0,96970.3,0.0
+ST060,VoltGrid Sector 109,Gurugram,Residential Society,3,8.4,17861.5,11.9,200859.6,24349.3
+ST061,VoltGrid Indirapuram,Ghaziabad,Mall,2,24.4,-32962.7,21.3,318483.2,89204.2
+ST062,VoltGrid Vaishali,Ghaziabad,Metro/Public Parking,3,6.7,11046.9,6.9,189792.6,9990.0
+ST063,VoltGrid Raj Nagar Extension,Ghaziabad,Residential Society,2,5.6,-26494.3,18.4,95098.9,18137.8
+ST064,VoltGrid Kaushambi,Ghaziabad,Metro/Public Parking,3,7.6,59965.5,7.3,453157.0,23801.9
+ST065,VoltGrid Crossings Republik,Ghaziabad,Residential Society,2,7.2,-9828.0,6.7,87458.4,6370.0
+ST066,VoltGrid NH-9 Dasna,Ghaziabad,Highway,3,5.3,445783.5,0.1,1227784.7,1006.5
+ST067,VoltGrid Vasundhara,Ghaziabad,Residential Society,3,9.8,28255.2,5.6,181501.9,10509.0
+ST068,VoltGrid Sahibabad,Ghaziabad,Fuel Station,3,0.7,-127894.8,0.0,133063.3,0.0
+ST069,VoltGrid Mohan Nagar,Ghaziabad,Fuel Station,2,1.1,-92989.4,1.4,142705.6,2005.2
+ST070,VoltGrid Siddharth Vihar,Ghaziabad,Residential Society,2,6.2,-8391.9,12.0,26794.0,4004.0
+ST071,VoltGrid Sector 15,Faridabad,Mall,4,5.2,128374.2,0.2,791951.8,1338.9
+ST072,VoltGrid NIT,Faridabad,Metro/Public Parking,2,7.9,23494.0,10.2,164329.0,18844.0
+ST073,VoltGrid Sector 21C,Faridabad,Residential Society,2,7.5,-8831.4,6.5,57417.9,4004.0
+ST074,VoltGrid Greater Faridabad,Faridabad,Residential Society,3,5.1,-17388.3,1.2,92204.6,1055.7
+ST075,VoltGrid Ballabgarh,Faridabad,Fuel Station,2,1.6,-65904.3,0.7,106367.5,684.8
+ST076,VoltGrid Sector 37,Faridabad,Office Park,2,11.5,-47602.0,12.7,137404.1,20566.0
+ST077,VoltGrid Surajkund Road,Faridabad,Highway,3,5.0,259573.1,0.3,839647.9,2343.0
+ST078,VoltGrid Neharpar,Faridabad,Residential Society,2,3.3,-34332.4,1.7,40424.3,797.3
+ST079,VoltGrid Old Faridabad,Faridabad,Metro/Public Parking,2,4.0,-15323.8,1.3,278087.2,3809.2
+ST080,VoltGrid Sector 86,Faridabad,Residential Society,2,3.5,-32991.0,3.1,43165.8,1456.0

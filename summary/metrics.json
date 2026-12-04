@@ -1,0 +1,343 @@
+{
+ "attempts": 127676,
+ "revenue": 33075382.41,
+ "gm": 17502293.32,
+ "gm_pct": 52.91637479211234,
+ "abandon_rate": 14.785080986246435,
+ "abandoned": 18877,
+ "interrupt_rate": 1.080860929227106,
+ "lost_total": 4413931.36,
+ "lost_pct_of_rev": 13.345065236994794,
+ "lost_by_reason": {
+  "Charger fault": 0.0,
+  "Charger unavailable": 22064.36,
+  "Long wait": 4391867.0,
+  "Vehicle/BMS cut-off": 0.0
+ },
+ "n_loss": 30,
+ "loss_types": {
+  "Residential Society": 15,
+  "Fuel Station": 9,
+  "Office Park": 3,
+  "Metro/Public Parking": 2,
+  "Mall": 1
+ },
+ "total_net": 6083855.5376591375,
+ "loss_total": -1179719.1623203282,
+ "profit_total": 7263574.699979465,
+ "util_mean": 9.703810277082859,
+ "util_median": 7.964361710510923,
+ "bottom16_rev_share": 11.9396501635187,
+ "bottom16_types": {
+  "Fuel Station": 9,
+  "Residential Society": 3,
+  "Metro/Public Parking": 2,
+  "Highway": 2
+ },
+ "bottom16_cities": {
+  "Faridabad": 5,
+  "Delhi": 4,
+  "Noida": 3,
+  "Ghaziabad": 2,
+  "Gurugram": 2
+ },
+ "bottom16_util_max": 5.065538767035881,
+ "bottom16_net": -285479.8541478439,
+ "bottom16_chargers": 40,
+ "bottom16_fixed": 2433905.5441478435,
+ "congested_names": [
+  "VoltGrid Aerocity",
+  "VoltGrid Sector 18",
+  "VoltGrid Sector 62",
+  "VoltGrid Sector 137",
+  "VoltGrid Sector 44",
+  "VoltGrid Cyber Hub",
+  "VoltGrid Golf Course Road",
+  "VoltGrid Udyog Vihar"
+ ],
+ "hot_rev_share": 14.128305312011054,
+ "hot_lost": 2343088.26,
+ "hot_abandon": 36.67379641642414,
+ "hot_chargers": 21,
+ "top8_by_lost": [
+  {
+   "station_name": "VoltGrid Cyber Hub",
+   "abandon_rate": 38.9,
+   "est_lost": 523845.0
+  },
+  {
+   "station_name": "VoltGrid Sector 18",
+   "abandon_rate": 36.2,
+   "est_lost": 516145.0
+  },
+  {
+   "station_name": "VoltGrid Aerocity",
+   "abandon_rate": 37.1,
+   "est_lost": 300520.0
+  },
+  {
+   "station_name": "VoltGrid Sector 62",
+   "abandon_rate": 36.4,
+   "est_lost": 290779.8
+  },
+  {
+   "station_name": "VoltGrid Udyog Vihar",
+   "abandon_rate": 36.4,
+   "est_lost": 280952.5
+  },
+  {
+   "station_name": "VoltGrid Golf Course Road",
+   "abandon_rate": 35.7,
+   "est_lost": 280072.0
+  },
+  {
+   "station_name": "VoltGrid Saket",
+   "abandon_rate": 13.2,
+   "est_lost": 260525.7
+  },
+  {
+   "station_name": "VoltGrid Sector 29",
+   "abandon_rate": 16.9,
+   "est_lost": 174370.0
+  }
+ ],
+ "uptime_pct": 99.45269587057211,
+ "down_hours": 10067.55,
+ "fault_events": 1447,
+ "chronic10_share_hours": 41.48715427288666,
+ "chronic10_share_events": 20.248790601243954,
+ "chronic10_ids": [
+  "CH0140",
+  "CH0205",
+  "CH0001",
+  "CH0112",
+  "CH0122",
+  "CH0110",
+  "CH0087",
+  "CH0109",
+  "CH0154",
+  "CH0141"
+ ],
+ "chronic10_repair": 1621300.0,
+ "repair_cost_total": 3447100.0,
+ "sla_breach_pct": 13.130615065653076,
+ "overheat_share_MayJun": 31.46067415730337,
+ "dc_sla_breach": 19.432773109243698,
+ "ac_sla_breach": 1.0101010101010102,
+ "grid_hours_per_charger": {
+  "Delhi": 9.8,
+  "Faridabad": 14.0,
+  "Ghaziabad": 17.4,
+  "Gurugram": 7.7,
+  "Noida": 5.6
+ },
+ "downtime_lost_rev_est": 354618.83944514184,
+ "hour_attempts": {
+  "0": 4161,
+  "1": 3757,
+  "2": 3503,
+  "3": 3148,
+  "4": 2990,
+  "5": 2813,
+  "6": 2624,
+  "7": 3382,
+  "8": 5021,
+  "9": 6876,
+  "10": 7061,
+  "11": 6012,
+  "12": 5299,
+  "13": 5226,
+  "14": 5216,
+  "15": 5324,
+  "16": 6472,
+  "17": 8247,
+  "18": 8848,
+  "19": 8544,
+  "20": 7359,
+  "21": 6064,
+  "22": 5047,
+  "23": 4682
+ },
+ "peak_share_17_21": 30.59463015758639,
+ "night_share": 19.623108493373852,
+ "fleet_rev_share": 26.550654505342727,
+ "fleet_sess_share": 22.042482008106692,
+ "commercial_rev_share": 1.7939694321435966,
+ "top10pct_rev_share": 40.48447597320908,
+ "top10pct_fleet_share": 64.7940074906367,
+ "n_customers": 5347,
+ "fleet_cust_n": 450,
+ "fast_slow": {
+  "AC Slow 7.4kW": {
+   "n": 118,
+   "rev": 9063685.0,
+   "avail": 979909.8,
+   "chg": 130133.3,
+   "months": 1344.9,
+   "rev_per_charger_month": 6739.5,
+   "util": 13.3
+  },
+  "DC Fast 30kW": {
+   "n": 79,
+   "rev": 15163001.8,
+   "avail": 624974.8,
+   "chg": 36893.5,
+   "months": 862.9,
+   "rev_per_charger_month": 17571.8,
+   "util": 5.9
+  },
+  "DC Fast 60kW": {
+   "n": 28,
+   "rev": 8848695.6,
+   "avail": 224527.8,
+   "chg": 10495.9,
+   "months": 310.3,
+   "rev_per_charger_month": 28512.8,
+   "util": 4.7
+  }
+ },
+ "offers": {
+  "Fleet Contract 12%": {
+   "n": 19485,
+   "rev": 7815144.49,
+   "kwh": 440999.44,
+   "el": 3782323.78,
+   "disc": 1050975.06,
+   "margin_kwh": 9.14
+  },
+  "Launch Offer 25%": {
+   "n": 1680,
+   "rev": 472290.56,
+   "kwh": 32417.55,
+   "el": 279631.74,
+   "disc": 154575.04,
+   "margin_kwh": 5.94
+  },
+  "Night Saver 20%": {
+   "n": 6294,
+   "rev": 1288082.92,
+   "kwh": 95176.92,
+   "el": 630326.32,
+   "disc": 318208.13,
+   "margin_kwh": 6.91
+  },
+  "No offer": {
+   "n": 81340,
+   "rev": 23499864.44,
+   "kwh": 1325393.11,
+   "el": 10880807.25,
+   "disc": 0.0,
+   "margin_kwh": 9.52
+  }
+ },
+ "night_ratio_offer": 1.7933579335793357,
+ "night_ratio_control": 1.4384321223709369,
+ "night_lift_pct": 24.674491461118244,
+ "night_offer_margin_kwh": 8.14575781776127,
+ "elec_kwh_peak": 9.123823516731923,
+ "elec_kwh_night": 6.732218882566754,
+ "elec_kwh_other": 7.935747115707756,
+ "rating_by_wait": {
+  "no wait": 4.45,
+  "1-10 min": 4.45,
+  "11-30 min": 4.22,
+  "30+ min": 3.39
+ },
+ "rating_interrupted": 2.0231788079470197,
+ "rating_completed": 4.447957162766816,
+ "rating_coverage": 38.07426991500573,
+ "idle_fee_total": 396317.1,
+ "idle_fee_share": 1.198223787974036,
+ "dc_idle_over10_pct": 24.72411935422206,
+ "dc_idle_over10_n": 14227,
+ "res_ac_avg_dur_h": 7.072681016405576,
+ "res_idle_share": 54.95356650868143,
+ "rev_nov": 2257323.35,
+ "rev_oct": 3898009.5,
+ "growth_pct": 72.68281480364787,
+ "rev_jun": 2667835.61,
+ "rev_may": 2698583.01,
+ "rev_jul": 3094864.96,
+ "rev_sep": 3341342.89,
+ "abandon_nov": 13.580533024333718,
+ "abandon_oct": 18.147349153428777,
+ "station_type": {
+  "Fuel Station": {
+   "rev": 1376912.8,
+   "el": 658548.3,
+   "fixed": 1433018.5,
+   "n": 9,
+   "ch": 21,
+   "net": -714653.9,
+   "net_margin": -51.9
+  },
+  "Highway": {
+   "rev": 6982355.7,
+   "el": 2871063.1,
+   "fixed": 1383408.6,
+   "n": 5,
+   "ch": 16,
+   "net": 2727884.0,
+   "net_margin": 39.1
+  },
+  "Mall": {
+   "rev": 10326175.3,
+   "el": 4815593.8,
+   "fixed": 3035062.0,
+   "n": 13,
+   "ch": 35,
+   "net": 2475519.4,
+   "net_margin": 24.0
+  },
+  "Metro/Public Parking": {
+   "rev": 6536115.3,
+   "el": 3281662.8,
+   "fixed": 2188846.0,
+   "n": 16,
+   "ch": 51,
+   "net": 1065606.5,
+   "net_margin": 16.3
+  },
+  "Office Park": {
+   "rev": 4890111.3,
+   "el": 2463167.8,
+   "fixed": 1815556.5,
+   "n": 13,
+   "ch": 38,
+   "net": 611387.1,
+   "net_margin": 12.5
+  },
+  "Residential Society": {
+   "rev": 2963712.0,
+   "el": 1483053.3,
+   "fixed": 1562546.2,
+   "n": 24,
+   "ch": 64,
+   "net": -81887.5,
+   "net_margin": -2.8
+  }
+ },
+ "new_n": 12,
+ "new_net": 509674.3348665298,
+ "launch_discount_cost": 154575.03999999998,
+ "fleet_discount_cost": 1050975.06,
+ "night_discount_cost": 318208.13,
+ "city_abandon": {
+  "Delhi": 11.3,
+  "Faridabad": 3.1,
+  "Ghaziabad": 9.1,
+  "Gurugram": 18.3,
+  "Noida": 22.4
+ },
+ "city_rev": {
+  "Delhi": 13131712.0,
+  "Faridabad": 2551000.0,
+  "Ghaziabad": 2855840.0,
+  "Gurugram": 9688327.0,
+  "Noida": 4848504.0
+ },
+ "top10_rev_share": 37.70668464358958,
+ "n_stations": 80,
+ "n_chargers": 225,
+ "n_customers_total": 5350
+}

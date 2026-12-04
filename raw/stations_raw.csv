@@ -1,0 +1,81 @@
+station_id,station_name,city,area,station_type,install_date,monthly_host_rent,host_type,latitude,longitude
+ST001,VoltGrid Connaught Place,Delhi,Connaught Place,Metro/Public Parking,2025-08-06,8000,Municipal/Metro parking,28.63414,77.18171
+ST002,VoltGrid Saket,Delhi,Saket,mall,2025-03-20,15000,Mall operator,28.65809,77.11263
+ST003,VoltGrid Nehru Place,Delhi,Nehru Place,Office Park,2024-11-08,8000,Corporate park,28.5119,77.25346
+ST004,VoltGrid Dwarka,Delhi,Dwarka,Metro/Public Parking,2024-03-21,8000,Municipal/Metro parking,28.59152,77.19344
+ST005,VoltGrid Rohini,Delhi,Rohini,mall,2025-04-28,15000,Mall operator,28.58097,77.10604
+ST006,VoltGrid Lajpat Nagar,Delhi,Lajpat Nagar,Metro/Public Parking,2026-04-21,8000,Municipal/Metro parking,28.56918,77.13791
+ST007,VoltGrid Karol Bagh,New Delhi,Karol Bagh,Metro/Public Parking,2026-04-02,8000,Municipal/Metro parking,28.59464,77.23095
+ST008,VoltGrid Janakpuri,Delhi,Janakpuri,Mall,2024-05-06,15000,Mall operator,28.71855,77.26767
+ST009,VoltGrid Pitampura,Delhi,Pitampura,Residential Society,2023-10-05,3000,RWA/Society,28.55329,77.34877
+ST010,VoltGrid Vasant Kunj,Delhi,Vasant Kunj,Mall,2023-05-28,15000,Mall operator,28.68168,77.41297
+ST011,VoltGrid Mayur Vihar,Delhi,Mayur Vihar,Residential Society,2024-08-14,3000,RWA/Society,28.4961,77.23801
+ST012,VoltGrid Okhla,Delhi,Okhla,Office Park,2025-06-30,8000,Corporate park,28.59046,77.13973
+ST013,VoltGrid Rajouri Garden,Delhi,Rajouri Garden,Mall,2026-01-21,15000,Mall operator,28.62529,77.05976
+ST014,VoltGrid Hauz Khas,Delhi,Hauz Khas,Metro/Public Parking,2025-06-01,8000,Municipal/Metro parking,28.65494,77.22774
+ST015,VoltGrid Laxmi Nagar,delhi,Laxmi Nagar,Metro/Public Parking,2025-05-03,8000,Municipal/Metro parking,28.66369,77.15209
+ST016,VoltGrid Preet Vihar,Delhi,Preet Vihar,Office Park,2023-11-21,8000,Corporate park,28.66943,77.17992
+ST017,VoltGrid Narela,Delhi,Narela,Fuel Station,2024-10-27,5000,Fuel retailer,28.58949,77.16615
+ST018,VoltGrid Mundka,Delhi,Mundka,Fuel Station,2023-08-06,5000,Fuel retailer,28.58154,77.19914
+ST019,VoltGrid Najafgarh,Delhi,Najafgarh,Fuel Station,2025-02-25,5000,Fuel retailer,28.67396,77.28362
+ST020,VoltGrid Burari,Delhi,Burari,Residential Society,2025-01-01,3000,RWA/Society,28.60051,77.21999
+ST021,VoltGrid Aerocity,Delhi,Aerocity,Office Park,2024-02-04,8000,Corporate park,28.5246,77.1979
+ST022,VoltGrid Kashmere Gate,Delhi,Kashmere Gate,Metro/Public Parking,2023-05-05,8000,Municipal/Metro parking,28.53457,77.1365
+ST023,VoltGrid Sarita Vihar,Delhi,Sarita Vihar,Residential Society,2025-09-17,3000,RWA/Society,28.54954,77.09177
+ST024,VoltGrid Vikaspuri,Delhi,Vikaspuri,Residential Society,2024-05-01,3000,RWA/Society,28.6487,77.17496
+ST025,VoltGrid Shalimar Bagh,Delhi,Shalimar Bagh,Mall,2025-07-05,15000,Mall operator,28.62387,77.20524
+ST026,VoltGrid Pragati Maidan,Delhi,Pragati Maidan,Metro/Public Parking,2024-12-10,8000,Municipal/Metro parking,28.66223,77.33276
+ST027,VoltGrid Kalkaji,Delhi,Kalkaji,Residential Society,2025-03-17,3000,RWA/Society,28.58399,77.21812
+ST028,VoltGrid Singhu Border NH-44,Delhi,Singhu Border NH-44,Highway,2025-02-27,12000,Dhaba/Highway plaza,28.625,77.27779
+ST029,VoltGrid Sector 18,Noida,Sector 18,Mall,2023-09-03,15000,Mall operator,28.57929,77.35605
+ST030,VoltGrid Sector 62,Noida,Sector 62,Office Park,2024-02-13,8000,Corporate park,28.51385,77.30805
+ST031,VoltGrid Sector 137,Noida,Sector 137,Residential Society,2026-04-06,3000,RWA/Society,28.56747,77.32344
+ST032,VoltGrid Sector 50,Noida,Sector 50,Residential Society,2024-06-20,3000,RWA/Society,28.48917,77.34023
+ST033,VoltGrid Gaur City,Noida,Gaur City,Residential Society,2023-04-12,3000,RWA/Society,28.51009,77.53999
+ST034,VoltGrid Sector 44,Noida,Sector 44,Office Park,2024-08-06,8000,Corporate park,28.50878,77.3335
+ST035,VoltGrid Sector 126,Noida,Sector 126,Office Park,2023-07-27,8000,Corporate park,28.45179,77.44969
+ST036,VoltGrid Pari Chowk,Noida,Pari Chowk,Metro/Public Parking,2025-02-11,8000,Municipal/Metro parking,28.56959,77.3278
+ST037,VoltGrid Sector 76,NOIDA,Sector 76,Residential Society,2024-12-15,3000,RWA/Society,28.50264,77.45621
+ST038,VoltGrid Sector 93,Noida,Sector 93,Residential Society,2025-08-02,3000,RWA/Society,28.53637,77.41795
+ST039,VoltGrid Yamuna Expressway,Noida,Yamuna Expressway,Highway,2025-02-12,12000,Dhaba/Highway plaza,28.56915,77.38004
+ST040,VoltGrid Sector 98 Expressway,Noida,Sector 98 Expressway,Fuel Station,2024-02-15,5000,Fuel retailer,28.56676,77.38815
+ST041,VoltGrid Sector 16,Noida,Sector 16,Metro/Public Parking,2026-07-08,8000,Municipal/Metro parking,28.58208,77.34516
+ST042,VoltGrid Sector 132,Noida ,Sector 132,Office Park,2024-03-29,8000,Corporate park,28.52861,77.42223
+ST043,VoltGrid Cyber Hub,Gurugram,Cyber Hub,Mall,2024-01-07,15000,Mall operator,28.42987,76.99475
+ST044,VoltGrid Golf Course Road,Gurugram,Golf Course Road,Office Park,2025-07-17,8000,Corporate park,28.45392,76.94081
+ST045,VoltGrid Sohna Road,Gurugram,Sohna Road,Residential Society,2026-03-19,3000,RWA/Society,28.34139,76.93714
+ST046,VoltGrid Udyog Vihar,Gurugram,Udyog Vihar,Office Park,2023-05-13,8000,Corporate park,28.3582,77.03868
+ST047,VoltGrid Sector 56,Gurugram,Sector 56,Office Park,2024-05-24,8000,Corporate park,28.36691,77.13714
+ST048,VoltGrid DLF Phase 3,Gurugram ,DLF Phase 3,Mall,2025-04-02,15000,Mall operator,28.38969,77.0378
+ST049,VoltGrid MG Road,Gurugram,MG Road,Metro/Public Parking,2023-08-29,8000,Municipal/Metro parking,28.48748,77.0183
+ST050,VoltGrid Sector 82,Gurugram,Sector 82,Residential Society,2024-05-18,3000,RWA/Society,28.39612,77.04661
+ST051,VoltGrid Manesar,Gurugram,Manesar,Fuel Station,2023-07-03,5000,Fuel retailer,28.43303,77.11802
+ST052,VoltGrid Sector 14,Gurugram,Sector 14,Metro/Public Parking,2026-05-17,8000,Municipal/Metro parking,28.55045,77.04196
+ST053,VoltGrid Kherki Daula NH-48,Gurugram,Kherki Daula NH-48,Highway,2024-05-30,12000,Dhaba/Highway plaza,28.43456,76.99784
+ST054,VoltGrid Sushant Lok,Gurugram,Sushant Lok,Residential Society,2024-01-11,3000,RWA/Society,28.51113,77.10404
+ST055,VoltGrid Sector 29,Gurugram,Sector 29,Mall,2023-10-04,15000,Mall operator,28.39415,77.05661
+ST056,VoltGrid Dwarka Expressway,Gurugram,Dwarka Expressway,Residential Society,2024-08-23,3000,RWA/Society,28.44512,77.1341
+ST057,VoltGrid Sector 49,Gurugram,Sector 49,Mall,2024-12-03,15000,Mall operator,28.393,77.03943
+ST058,VoltGrid IMT Manesar,Gurugram,IMT Manesar,Office Park,2025-08-19,8000,Corporate park,28.43577,76.94089
+ST059,VoltGrid Pataudi Road,Gurugram,Pataudi Road,Fuel Station,2024-04-23,5000,Fuel retailer,28.51832,76.93083
+ST060,VoltGrid Sector 109,Gurgaon,Sector 109,Residential Society,2023-08-02,3000,RWA/Society,28.33859,77.14216
+ST061,VoltGrid Indirapuram,Ghaziabad,Indirapuram,Mall,2025-05-08,15000,Mall operator,28.69961,77.57446
+ST062,VoltGrid Vaishali,Ghaziabad,Vaishali,Metro/Public Parking,2026-05-07,8000,Municipal/Metro parking,28.68584,77.44123
+ST063,VoltGrid Raj Nagar Extension,Ghaziabad,Raj Nagar Extension,Residential Society,2025-01-01,3000,RWA/Society,28.62761,77.42698
+ST064,VoltGrid Kaushambi,Ghaziabad,Kaushambi,Metro/Public Parking,2023-06-02,8000,Municipal/Metro parking,28.56798,77.5561
+ST065,VoltGrid Crossings Republik,Ghaziabad,Crossings Republik,Residential Society,2023-12-25,3000,RWA/Society,28.67425,77.37631
+ST066,VoltGrid NH-9 Dasna,Ghaziabad,NH-9 Dasna,Highway,2025-03-07,12000,Dhaba/Highway plaza,28.63214,77.39117
+ST067,VoltGrid Vasundhara,Ghaziabad,Vasundhara,Residential Society,2025-05-07,3000,RWA/Society,28.68549,77.49883
+ST068,VoltGrid Sahibabad,Ghaziabad,Sahibabad,Fuel Station,2024-04-21,5000,Fuel retailer,28.67073,77.42618
+ST069,VoltGrid Mohan Nagar,Ghaziabad,Mohan Nagar,Fuel Station,2025-04-11,5000,Fuel retailer,28.78132,77.45344
+ST070,VoltGrid Siddharth Vihar,Ghaziabad,Siddharth Vihar,Residential Society,2026-06-15,3000,RWA/Society,28.65245,77.44236
+ST071,VoltGrid Sector 15,Faridabad,Sector 15,Mall,2024-03-06,15000,Mall operator,28.33726,77.34143
+ST072,VoltGrid NIT,Faridabad,NIT,Metro/Public Parking,2026-06-26,8000,Municipal/Metro parking,28.42145,77.41632
+ST073,VoltGrid Sector 21C,Faridabad,Sector 21C,Residential Society,2026-03-04,3000,RWA/Society,28.4243,77.32414
+ST074,VoltGrid Greater Faridabad,Faridabad,Greater Faridabad,Residential Society,2023-10-16,3000,RWA/Society,28.50404,77.36288
+ST075,VoltGrid Ballabgarh,Faridabad,Ballabgarh,Fuel Station,2024-12-15,5000,Fuel retailer,28.46736,77.17429
+ST076,VoltGrid Sector 37,Faridabad,Sector 37,Office Park,2024-11-01,8000,Corporate park,28.43388,77.31439
+ST077,VoltGrid Surajkund Road,Faridabad,Surajkund Road,Highway,2026-02-04,12000,Dhaba/Highway plaza,28.51133,77.25877
+ST078,VoltGrid Neharpar,Faridabad,Neharpar,Residential Society,2025-05-08,3000,RWA/Society,28.32569,77.23248
+ST079,VoltGrid Old Faridabad,Faridabad,Old Faridabad,Metro/Public Parking,2023-09-08,8000,Municipal/Metro parking,28.36412,77.25633
+ST080,VoltGrid Sector 86,Faridabad,Sector 86,Residential Society,2025-04-11,3000,RWA/Society,28.34404,77.29441
