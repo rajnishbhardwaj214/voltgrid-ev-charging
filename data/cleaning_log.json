@@ -1,0 +1,13 @@
+{
+ "sessions_rows_raw": 128122,
+ "duplicate_sessions_removed": 446,
+ "status_labels_standardised": 757,
+ "energy_missing_imputed": 862,
+ "energy_outliers_corrected": 11,
+ "payment_method_missing_set_unknown": 1683,
+ "guest_sessions_customer_id_set_GUEST": 4883,
+ "ratings_missing_left_as_null": 85871,
+ "sessions_rows_clean": 127676,
+ "city_labels_standardised": 6,
+ "station_type_labels_standardised": 2
+}

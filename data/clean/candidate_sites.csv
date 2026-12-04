@@ -1,0 +1,32 @@
+site_id,city,area,site_type,nearest_station_id,nearest_station_distance_km,ev_density_index,traffic_index,competitor_chargers_2km,grid_ready,est_monthly_rent
+CS01,Delhi,Greater Kailash II,Mall,ST002,2.8,71,45,5,Y,14121
+CS02,Delhi,Vasant Vihar,Mall,ST010,3.4,72,64,6,Y,16467
+CS03,Delhi,RK Puram,Metro/Public Parking,ST014,1.4,82,67,9,Y,9360
+CS04,Delhi,Punjabi Bagh,Mall,ST013,1.0,44,63,2,Y,13693
+CS05,Delhi,Mahipalpur NH-48,Highway,ST021,0.9,54,88,3,N,14434
+CS06,Delhi,Dwarka Sector 10,Metro/Public Parking,ST004,0.9,54,52,3,Y,8813
+CS07,Delhi,Model Town,Residential Society,ST009,2.3,55,55,3,Y,2820
+CS08,Delhi,Sarojini Nagar,Metro/Public Parking,ST014,0.9,82,69,5,Y,7952
+CS09,Noida,Sector 63,Office Park,ST030,0.9,69,47,3,Y,9265
+CS10,Noida,Atta Market Sector 27,Mall,ST029,2.7,72,74,5,Y,15418
+CS11,Noida,Sector 125,Office Park,ST035,1.7,59,45,3,Y,9056
+CS12,Noida,Alpha Greater Noida,Residential Society,ST036,0.8,66,64,6,Y,3151
+CS13,Noida,Sector 143,Residential Society,ST031,2.1,50,46,1,Y,2994
+CS14,Noida,Sector 1,Metro/Public Parking,ST041,1.5,65,54,4,N,7365
+CS15,Gurugram,Udyog Vihar Phase 5,Office Park,ST046,3.1,75,69,4,Y,7408
+CS16,Gurugram,Golf Course Extension,Office Park,ST044,2.1,66,64,6,Y,7497
+CS17,Gurugram,Sector 65,Mall,ST057,3.4,49,58,2,Y,13333
+CS18,Gurugram,Sector 15,Metro/Public Parking,ST052,3.3,42,86,5,N,6930
+CS19,Gurugram,Hero Honda Chowk NH-48,Highway,ST053,1.4,86,72,5,Y,13022
+CS20,Gurugram,Sector 83,Residential Society,ST050,3.4,51,92,6,Y,3691
+CS21,Gurugram,Cyber City Phase 2,Office Park,ST043,2.4,89,70,6,Y,8309
+CS22,Ghaziabad,Shipra Mall Indirapuram,Mall,ST061,1.5,44,63,6,Y,17377
+CS23,Ghaziabad,Hapur Bypass,Highway,ST066,0.8,51,84,4,Y,10275
+CS24,Ghaziabad,Vaishali Sector 4,Metro/Public Parking,ST062,2.3,74,61,2,Y,7589
+CS25,Ghaziabad,Raj Nagar Ext Sector 3,Residential Society,ST063,2.2,25,60,1,Y,3192
+CS26,Faridabad,Sector 16,Metro/Public Parking,ST072,1.0,47,60,3,Y,7286
+CS27,Faridabad,Surajkund Road East,Highway,ST077,2.7,46,62,2,Y,14659
+CS28,Faridabad,Sector 29,Office Park,ST076,2.5,27,69,0,Y,7778
+CS29,Delhi,Narela Sector A-10,Fuel Station,ST017,3.0,10,54,0,Y,5159
+CS30,Delhi,Mundka Industrial,Fuel Station,ST018,2.9,10,47,2,N,6004
+CS31,Noida,Sector 98 Service Road,Fuel Station,ST040,2.1,17,70,0,N,5580
